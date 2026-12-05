@@ -1,0 +1,12 @@
+# Repo manifest — central configuration
+
+[just-recipes]
+repo = 'homelab/just-recipes'
+ref = 'main'
+dir = '.shared-just-recipes'
+
+[homelab-cli]
+# CLI the shared recipes delegate to — `just init` auto-syncs the uv tool
+# from this ref (HOMELAB_CLI_REF overrides).
+repo = 'homelab/homelab-cli'
+ref = 'main'
