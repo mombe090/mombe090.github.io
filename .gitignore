@@ -82,3 +82,6 @@ terraform.rc
 #Ignore Kubeconfig files
 kube_config
 .shared-just-recipes/
+
+# Zensical build output
+site/
