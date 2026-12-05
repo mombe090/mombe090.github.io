@@ -1,4 +1,5 @@
 import 'sync.just'
+import? '.shared-just-recipes/src/dev/docs.just'
 
 set shell := ['bash', '-eu', '-o', 'pipefail', '-c']
 
